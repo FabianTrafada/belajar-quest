@@ -1,0 +1,10 @@
+{
+  "name": "belajar-quest",
+  "displayName": "Belajar Quest",
+  "version": "1.0.0",
+  "description": "Turns any subject into a Duolingo-style study app with a learning path, hearts, XP, a pettable mascot and a day-by-day plan up to your exam.",
+  "author": { "name": "FabianTrafada", "url": "https://github.com/FabianTrafada" },
+  "repository": "https://github.com/FabianTrafada/belajar-quest",
+  "license": "MIT",
+  "keywords": ["study", "exam", "learning", "flashcards", "education", "indonesia"]
+}

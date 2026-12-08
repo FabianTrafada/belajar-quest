@@ -1,0 +1,14 @@
+{
+  "name": "belajar-quest",
+  "description": "Belajar Quest: turn any subject into a Duolingo-style study app that coaches you to your exam.",
+  "owner": {
+    "name": "FabianTrafada"
+  },
+  "plugins": [
+    {
+      "name": "belajar-quest",
+      "source": "./",
+      "description": "Turns any subject into a Duolingo-style study app with a day-by-day plan up to your exam."
+    }
+  ]
+}
